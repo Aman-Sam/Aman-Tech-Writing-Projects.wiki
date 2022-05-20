@@ -1,4 +1,5 @@
-![Brit-Logo](https://github.com/Aman-Sam/Aman-Tech-Writing-Projects/blob/main/Brit_Logo.png)
+![Brit-Logo](https://github.com/Aman-Sam/Aman-Tech-Writing-Projects/blob/main/Brit_Logo.png)                                     ![Sahara Logo](https://github.com/Aman-Sam/Aman-Tech-Writing-Projects/blob/main/Sahara_Logo.jpg)
+
 ## OUM
 
 # RD.020 HIGH-LEVEL BUSINESS DESCRIPTIONS
