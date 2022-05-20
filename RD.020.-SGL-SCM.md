@@ -1,3 +1,4 @@
+![Brit-Logo](https://github.com/Aman-Sam/Aman-Tech-Writing-Projects/blob/main/Brit_Logo.png)
 ## OUM
 
 # RD.020 HIGH-LEVEL BUSINESS DESCRIPTIONS
