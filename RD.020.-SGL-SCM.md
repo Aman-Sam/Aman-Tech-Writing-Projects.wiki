@@ -1,4 +1,4 @@
-![Sahara Logo](https://github.com/Aman-Sam/Aman-Tech-Writing-Projects/blob/main/Sahara_Logo.jpg)
+!(https://github.com/Aman-Sam/Aman-Tech-Writing-Projects/blob/main/Sahara_Logo.jpg)
 
 [Sahara Group](https://www.sahara-group.com/)
 ## OUM
